@@ -1561,7 +1561,16 @@
         },
         "genesis_267286_5909": {
             "name": "GE P42DC Genesis",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "Fear the AWACS train",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/train-back-UAEAF.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/train-front-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Carriage Texture",
                 "Locomotive Texture"
