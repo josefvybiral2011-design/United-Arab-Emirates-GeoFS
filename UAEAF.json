@@ -656,7 +656,16 @@
         },
         "P170_267286_5193": {
             "name": "Boeing b747-8I",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "Al Emarat",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/b748-UAEAF.png",
+            ""
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Texture",
                 "Wing texture"
@@ -708,7 +717,15 @@
         },
         "Boeing 767-400_230250_4764": {
             "name": "Boeing b767-400ER",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "AEW&C",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/E-767-UAEAF-AWACS.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -730,7 +747,15 @@
         },
         "72e_380019_5519": {
             "name": "Boeing b777-200ER",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "Wakb",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/b77F-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Metallic Roughness shader",
                 "Texture"
@@ -766,7 +791,16 @@
         },
         "777_300": {
             "name": "Boeing b777-300ER",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "gov",
+          "texture": [
+            "",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/B773-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Specular shader",
                 "Texture"
@@ -818,7 +852,29 @@
         },
         "Boeing p8I Neptune_427352_3292": {
             "name": "Boeing p8I Neptune",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "UAEAF P8I",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/P-8i-UAEAF-3.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "UAE p8i 2",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/P-8i-UAEAF-2.png"
+          ],
+          "credits": "TarunBeast"
+        },
+        {
+          "name": "UAE p8i 3",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/P-8i-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
