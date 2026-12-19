@@ -1245,7 +1245,7 @@
             ]
         },
         "Dassault Mirage 2000-5_286491_3617": {
-            "name": "Dessault Mirage 2000-5",
+            "name": "Dassault Mirage 2000-5",
             "liveries": [
         {
           "name": "mirage 1",
@@ -1270,7 +1270,7 @@
             ]
         },
         "5347": {
-            "name": "Dessault Mirage F1",
+            "name": "Dassault Mirage F1",
             "liveries": [],
             "labels": [
                 "Texture"
@@ -1280,8 +1280,79 @@
             ]
         },
         "rafale": {
-            "name": "Dessault Rafale M",
-            "liveries": [],
+            "name": "Dassault Rafale M",
+            "liveries": [
+        {
+          "name": "UAE Rafale",
+          "texture": [
+            "",
+            "https://i.ibb.co/cS6kW02T/rafaleuae.jpg",
+            "",
+            ""
+          ],
+          "credits": "Raptor4001"
+        },
+        {
+          "name": "Rafale Realistic Camo",
+          "texture": [
+            "",
+            "https://i.ibb.co/rnVNZ4t/Rafale-UAEAF-2.png",
+            "",
+            ""
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Default Livery",
+          "texture": [
+            "",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/Rafale-UAEAF-default.png",
+            "",
+            ""
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Rafale 3",
+          "texture": [
+            "",
+            "https://i.ibb.co/qLnJWM3F/Rafale-UAEAF-1.png",
+            "",
+            ""
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Rafale 5",
+          "texture": [
+            "",
+            "https://i.ibb.co/HD2SGgHw/UAEAF-rafale-5.jpg",
+            "",
+            ""
+          ],
+          "credits": "valery3737"
+        },
+        {
+          "name": "Al-Nasr Rafale",
+          "texture": [
+            "",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/Nasr-Al-Emarat-rafale.png",
+            "",
+            ""
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Onyx's personal",
+          "texture": [
+            "",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Personal/Rafale-onyx-personal.png",
+            "",
+            ""
+          ],
+          "credits": "Onyx"
+        }
+      ],
             "labels": [
                 "Normal map",
                 "Main texture",
@@ -1407,7 +1478,17 @@
         },
         "ec135": {
             "name": "Eurocopter EC135",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "Government",
+          "texture": [
+            "",
+            "",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/EC-135-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Normal map",
                 "Specular shader",
@@ -1431,7 +1512,36 @@
         },
         "A10 II Warthog_310810_2310": {
             "name": "Fairchild A10-C Thunderbolt II Warthog",
-            "liveries": [],
+            "liveries": [
+          {
+              "name": "A10 Desert Hog",
+              "texture": [
+                  "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/A-10C-UAEAF.png"
+              ],
+              "credits": "BorecPepik"
+          },
+          {
+              "name": "A10 Default",
+              "texture": [
+                  "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/A-10C-UAEAF-camo.png"
+              ],
+              "credits": "BorecPepik"
+          },
+          {
+              "name": "A10 gray with mouth",
+              "texture": [
+                  "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/A-10C-UAEAF-gray-mouth.png"
+              ],
+              "credits": "BorecPepik"
+          },
+          {
+              "name": "A10 gray",
+              "texture": [
+                  "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/A-10C-UAEAF-gray.png"
+              ],
+              "credits": "BorecPepik"
+          }
+      ],
             "labels": [
                 "Texture"
             ],
