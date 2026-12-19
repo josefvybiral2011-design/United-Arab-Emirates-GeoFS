@@ -854,7 +854,7 @@
             "name": "Boeing p8I Neptune",
             "liveries": [
         {
-          "name": "UAEAF P8I",
+          "name": "UAE P8i 1",
           "texture": [
             "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/P-8i-UAEAF-3.png"
           ],
@@ -948,7 +948,15 @@
         },
         "metroliner_267286_5772": {
             "name": "Budd Metroliner",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "tren",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/train-back-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -988,7 +996,22 @@
         },
         "cessna_172": {
             "name": "Cessna 172 Skyhawk",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "wtf",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/c172-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "why",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/c172-UAEAF-2.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -1032,7 +1055,17 @@
         },
         "2cv": {
             "name": "Citroen 2CV",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "Panzerkampfwagen IV",
+          "texture": [
+            "",
+            "",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/2CV-UAEAF-LOL.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Normal map",
                 "Specular shader",
@@ -1068,7 +1101,15 @@
         },
         "CubCrafters CC19 XCub_450602_5499": {
             "name": "CubCrafters CC19 XCub",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "a1r's personal",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Personal/xcub-a1r-personal.png"
+          ],
+          "credits": "A1rbus"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -1119,8 +1160,81 @@
             ]
         },
         "alphajet_paf": {
-            "name": "Dessault - Dornier Alpha Jet",
-            "liveries": [],
+            "name": "Dassault - Dornier Alpha Jet",
+            "liveries": [
+        {
+            "name": "Light Attack Airctaft",
+            "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/Alpha-F-UAEAF.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/Alpha-W-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 1 Borec",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-1.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 2 Borb",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-2.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 3 Beluga",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-3.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 4 Onyx",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-4.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 5 Arnie",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-5.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 6 A1rbus",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-6.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 7 Infinity",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-7.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 0 Unlabeled",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-0.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Fuselage texture",
                 "Wing texture"
@@ -1132,7 +1246,22 @@
         },
         "Dassault Mirage 2000-5_286491_3617": {
             "name": "Dessault Mirage 2000-5",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "mirage 1",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/MIRAGE-2000-UAEAF-1.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "mirage 2",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/MIRAGE-2000-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
