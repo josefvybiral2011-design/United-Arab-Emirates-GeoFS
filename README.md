@@ -68,4 +68,4 @@ Replace the existing JSON file in the repository with the updated version
 ## Disclaimer
 This repository is part of a **community-driven roleplay project** created for use within **GeoFS Military Roleplay (GMRP)**. It is **not affiliated with the real United Arab Emirates Air Force (UAEAF), the UAE Government, or any official military organization**.  
 
-###thanks to Supremeguy and Raptor4001 for making the previos VAs
+### thanks to Supremeguy and Raptor4001 for making the previos VAs
