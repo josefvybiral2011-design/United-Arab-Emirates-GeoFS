@@ -95,7 +95,15 @@
         },
         "airbus a320-214 (Easyjet)_427352_2871": {
             "name": "Airbus a320neo",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "UAE gov",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/a320neo-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -263,7 +271,15 @@
         },
         "a350": {
             "name": "Airbus a350-900",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "German guy",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/a350-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Specular shader",
                 "Texture"
@@ -1767,14 +1783,52 @@
         },
         "NK-V_267286_2525": {
             "name": "Ilyushin IL-76TD",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "Cargo (with camo)",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/il76-UAEAF-4.png",
+            ""
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "UAE GOV",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/il76-UAEAF-3.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/il76-UAEAF-3-wings.png"
+          ],
+          "credits": "737max8"
+        },
+        {
+          "name": "UAE Ministry Of Defence",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/il76-UAEAF%20.png",
+            ""
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "UAEAF",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/il76-UAEAF-2.jpg",
+            ""
+          ],
+          "credits": "BorecPepik and Gamer"
+        },
+        {
+          "name": "Wakb",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/il76-UAEAF-wakb.png",
+            ""
+          ],
             "labels": [
                 "Fuselage texture",
                 "Wing texture"
             ],
             "defshader": [
                 "",
-                "https://cdn.jsdelivr.net/gh/kolos26/GEOFS-LiverySelector@main/liveries/ilyushin_il76/wing/base.webp"
+                "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/il76-UAEAF-wings.png"
             ]
         },
         "il96_267286_5884": {
@@ -1821,7 +1875,72 @@
         },
         "F22 Test_285706_2857": {
             "name": "Lockheed Martin F22 Raptor",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "UAE Stealth 01",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-22-UAEAF-3.png",
+            ""
+          ],
+          "credits": "Raptor4001"
+        },
+        {
+          "name": "UAE Stealth 02",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-22-UAEAF-4.png",
+            ""
+          ],
+          "credits": "Raptor4001"
+        },
+        {
+          "name": "UAE Stealth 03",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-22-UAEAF-2.png",
+            ""
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "UAE Stealth 04",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-22-UAEAF.png",
+            ""
+          ],
+          "credits": "borecpepik"
+        },
+        {
+          "name": "UAE Golden Raptor",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-22-UAEAF-golden_raptor.png",
+            ""
+          ],
+          "credits": "Raptor4001"
+        },
+        {
+          "name": "UAE Stealth 05",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-22-UAEAF-1.png",
+            "https://github.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/blob/main/Liveries/Jets/F-22-blank-UAEAF.png?raw=true"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Raptor_Personal",
+          "texture": [
+            "https://i.ibb.co/G449hdhm/f-22lightning.png",
+            "https://i.ibb.co/xSfmnCmm/spritofamerica-shader.png"
+          ],
+          "credits": "Raptor4001"
+        },
+        {
+          "name": "Raptor_Personal 02",
+          "texture": [
+            "https://i.ibb.co/p6pd9Xv8/f-22-new.png",
+            "https://i.ibb.co/xSfmnCmm/spritofamerica-shader.png"
+          ],
+          "credits": "Raptor4001"
+        }
+      ],
             "labels": [
                 "Texture",
                 "Metallic Roughness shader"
@@ -1833,7 +1952,43 @@
         },
         "M135_267286_5229": {
             "name": "Lockheed Martin F35B Lightning II",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "UAE F-35",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-35-UAEAF-1%20(2).png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Desert Ghost",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-35-UAEAF-desert-ghost.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/UAEAF-f-35-alnasr.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "F-35I",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-35I-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Dust devil",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-35-UAEAF-1.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -1865,7 +2020,36 @@
         },
         "fa18": {
             "name": "McDonell Douglas - Boeing F/A-18F Super Hornet",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "Blue Camo",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/FA-18-UAEAF-sea-camo.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Desert Hornet",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/FA-18-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Al Nasr",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/nasr-fa18.png"
+          ],
+          "credits": "BorecPepik"
+        },
+                {
+          "name": "Stealthy",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/FA-18-UAEAF-3.png"
+          ],
+          "credits": "BorecPepik & Will"
+        }
+     ],
             "labels": [
                 "Texture"
             ],
@@ -1875,7 +2059,23 @@
         },
         "dc10": {
             "name": "McDonell Douglas DC-10-40",
-            "liveries": [],
+            "liveries": [
+        {
+        "name": "Emirati Firefighting team",
+        "texture": [
+          "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/DC-10-UAEAF.png"
+        ],
+         "alias": "2",
+        "credits": "BorecPepik"
+        },
+        {
+          "name": "Red Croissant",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/DC-10-UAEAF-croissant.png"
+          ],
+          "credits": "boing737max8"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -1885,7 +2085,57 @@
         },
         "F-15C_450602_3591": {
             "name": "McDonnell Douglas F-15C Eagle",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "UAE F-15",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-15-UAEAF-2.png"
+          ],
+          "credits": "Raptor4001"
+        },
+        {
+          "name": "UAEAF F-15 2",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F15-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "UAEAF F-15 3",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-15-UAEAF-1.png"
+          ],
+          "credits": "boeing7378max"
+        },
+        {
+          "name": "Desert eagle",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-15-UAEAF-bird.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Night Eagle",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-15-UAEAF-bird-black.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Classic Gray",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-15-UAEAF.classic.png"
+          ],
+          "credits": "BorecPepik"
+        },
+         {
+          "name": "Desert Camo",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-15I-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+            ],
             "labels": [
                 "Texture"
             ],
