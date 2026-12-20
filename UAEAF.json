@@ -1,6 +1,6 @@
 {
     "name": "🇦🇪 United Arab Emirates 🇦🇪",
-    "color": "red",
+    "color": "#000000",
     "bgcolor": "#f0d795",
     "aircrafts": {
         "concorde": {
@@ -2148,7 +2148,22 @@
         },
         "md11_267286_5387": {
             "name": "McDonnell Douglas MD11",
-            "liveries": [],
+            "liveries": 
+        {
+          "name": "KC-10 extender",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/KC-10-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "UAE tanker",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/KC-10-UAEAF-2.png"
+          ],
+          "credits": "737max8"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -2158,7 +2173,26 @@
         },
         "P180_267286_2953": {
             "name": "NASA Space Shuttle",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "Space Shuttle Emarat",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/Space%20Shuttle%20Emarat.png",
+            "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/main/liveries/space_shuttle/extras/EFT.png",
+            "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/main/liveries/space_shuttle/extras/SRB.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Thuraya-1",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/Space%20shuttle%20al%20thuraya-1.png",
+            "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/main/liveries/space_shuttle/extras/EFT.png",
+            "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/main/liveries/space_shuttle/extras/SRB.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Texture",
                 "EFT",
@@ -2172,7 +2206,22 @@
         },
         "t38": {
             "name": "Northrop T-38 Talon",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "UAE Training",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/T-38-UAEAF.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Desert Tiger",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/T-38-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -2182,7 +2231,29 @@
         },
         "Northrop YF-23_448101_5431": {
             "name": "Northrop YF-23",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "UAEAF YF-23 1 Grey",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/YF-23-UAEAF-2.png"
+          ],
+          "credits": "thesupremeguy"
+        },
+        {
+          "name": "UAEAF YF-23 2",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/YF-23-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "UAEAF YF-23 3",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/YF-23-UAEAF-1.png"
+          ],
+          "credits": "Boeing7378max"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -2202,7 +2273,28 @@
         },
         "pc7": {
             "name": "Pilatus PC-7 Mk-I",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "PC-7 trainer aircraft",
+          "texture": [
+            "",
+            "",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/PC-7-UAEAF.jpg",
+            ""
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "PC-7 realistic",
+          "texture": [
+            "",
+            "",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/PC-7-UAEAF-real.png",
+            ""
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Normal map",
                 "Specular shader",
@@ -2294,7 +2386,29 @@
         },
         "Sikorsky UH-60 Black Hawk_380019_3068": {
             "name": "Sikorsky UH-60 Black Hawk",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "UH-60 Realistic",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/UH-60-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "UAEAF UH-60 2",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/UH-60-UAEAF-2.png"
+          ],
+          "credits": "Assassin 🍑"
+        },
+        {
+          "name": "UAE UH60 3",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/UH-60-UAEAF-3.png"
+          ],
+          "credits": "737max8"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -2320,7 +2434,50 @@
         },
         "su35": {
             "name": "Sukhoi Su-35 Flanker",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "UAE Flanker",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/Su-35-UAEAF-nadech.png"
+          ],
+          "credits": "Nadech"
+        },
+        {
+          "name": "Super Flanker",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/Su-35-UAEAF-splinter-camo.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Digital Camo",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/su-35-UAEAF-digital-camo.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Tiger Flanker",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/Su-35-UAEAF-tiger-camo.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Gray Camo",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/Su-35-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Borec's personal",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Personal/su-35-borec-personal.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -2350,7 +2507,15 @@
         },
         "tu144_267286_6039": {
             "name": "Tupolev Tu-144D",
-            "liveries": [],
+            "liveries": [        
+        {
+          "name": "Government",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/Tu-144-UAEAF.png"
+          ]
+          "credits": "BorecPepik"
+        }
+        ],
             "labels": [
                 "Texture"
             ],
