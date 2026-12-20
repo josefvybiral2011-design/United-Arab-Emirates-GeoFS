@@ -1871,7 +1871,15 @@
         },
         "M200V_267286_2864": {
             "name": "Leonardo - AugustaWestland AW609",
-            "liveries": [],
+            "liveries": [
+         {
+          "name": "Navy",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/AW609-UAEAF.png",
+          ],
+            "credits": "BorecPepik"
+         }
+            ],
             "labels": [
                 "Texture"
             ],
