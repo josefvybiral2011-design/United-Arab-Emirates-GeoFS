@@ -1,5 +1,5 @@
 {
-    "name": "🇦🇪 United Arab Emirates (Squadron leaders) 🇦🇪",
+    "name": "🇦🇪 United Arab Emirates Squadron leaders 🇦🇪",
     "color": "000000",
     "bgcolor": "#f0d795",
     "aircrafts": {
@@ -135,15 +135,7 @@
         },
         "Airbus A400M Atlas_388316_2856": {
             "name": "Airbus a330-200",
-            "liveries": [
-        {
-          "name": "MRTT",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/A330MRTT-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture"
             ],
@@ -163,29 +155,7 @@
         },
         "a33x backup_230250_4631": {
             "name": "Airbus a330-900neo",
-            "liveries": [
-        {
-          "name": "UAE Special Flights and Captures, with cockpit mask",
-          "texture": [
-            "https://i.ibb.co/CKX368xx/a330neo-UAEAFF.png"
-          ],
-          "credits": "Boeing737-8Max"
-        },
-        {
-          "name": "UAE GOV",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/A330-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "UAEAF 1st Anniversary Edition",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/A330-UAEAF-1Y.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture"
             ],
@@ -225,15 +195,7 @@
         },
         "_260077_2973": {
             "name": "Airbus a350-1000",
-            "liveries": [
-        {
-          "name": "UAE gov",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/A350-UAEAF-1.png"
-          ],
-          "credits": "boing"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture"
             ],
@@ -303,16 +265,7 @@
         },
         "an124_267286_6014": {
             "name": "Antonov An-124-100M Ruslan",
-            "liveries": [
-        {
-          "name": "Wakb",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/An-124-UAEAF.png",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/An-124-engines-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture",
                 "Wing texture"
@@ -334,16 +287,7 @@
         },
         "An-225 2.0_260077_2788": {
             "name": "Antonov An-225 Mriya",
-            "liveries": [
-        {
-          "name": "Wakb",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/An-124-UAEAF.png",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/An-124-engines-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Fuselage texture",
                 "Engine texture"
@@ -379,35 +323,7 @@
         },
         "ATR 72-600 (SAS)_267286_2420": {
             "name": "ATR 72-600",
-            "liveries": [
-        {
-          "name": "ATR 1",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/ATR-72-UAEAF.png",
-            "",
-            ""
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "ATR 2",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/ATR-72-UAEAF-2.png",
-            "",
-            ""
-          ],
-          "credits": "William"
-        },
-                {
-          "name": "ATR 3",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/ATR-72-UAEAF-3.png",
-            "",
-            ""
-          ],
-          "credits": "William"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture",
                 "Normal map",
@@ -431,16 +347,7 @@
         },
         "BAe 146 Rework_310810_5947": {
             "name": "BAe 146-300 / Avro RJ100",
-            "liveries": [
-        {
-          "name": "UAE gov",
-          "texture": [
-            "",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/rj100-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Emissive map",
                 "Texture"
@@ -494,15 +401,7 @@
         },
         "b720_267286_5987": {
             "name": "Boeing b720",
-            "liveries": [
-        {
-          "name": "Vomit Comet",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/b720-vomit-comet.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture"
             ],
@@ -586,15 +485,7 @@
         },
         "EL AL 737-900_427352_2769": {
             "name": "Boeing b737-MAX8",
-            "liveries": [
-        {
-          "name": "Doomsday Plane",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/B738max-UAEAF-AN-81-1.png"
-          ],
-          "credits": "Borb"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture"
             ],
@@ -604,15 +495,7 @@
         },
         "Shenyang J-8 (Jeffa)_1043239_5314": {
             "name": "Boeing b747-100 SCA",
-            "liveries": [
-        {
-          "name": "SCA",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/b741-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture"
             ],
@@ -656,16 +539,7 @@
         },
         "P170_267286_5193": {
             "name": "Boeing b747-8I",
-            "liveries": [
-        {
-          "name": "Al Emarat",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/b748-UAEAF.png",
-            ""
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture",
                 "Wing texture"
@@ -717,15 +591,7 @@
         },
         "Boeing 767-400_230250_4764": {
             "name": "Boeing b767-400ER",
-            "liveries": [
-        {
-          "name": "AEW&C",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/E-767-UAEAF-AWACS.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture"
             ],
@@ -747,15 +613,7 @@
         },
         "72e_380019_5519": {
             "name": "Boeing b777-200ER",
-            "liveries": [
-        {
-          "name": "Wakb",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/b77F-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Metallic Roughness shader",
                 "Texture"
@@ -852,29 +710,7 @@
         },
         "Boeing p8I Neptune_427352_3292": {
             "name": "Boeing p8I Neptune",
-            "liveries": [
-        {
-          "name": "UAE P8i 1",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/P-8i-UAEAF-3.png"
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "UAE p8i 2",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/P-8i-UAEAF-2.png"
-          ],
-          "credits": "TarunBeast"
-        },
-        {
-          "name": "UAE p8i 3",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/P-8i-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture"
             ],
@@ -948,15 +784,7 @@
         },
         "metroliner_267286_5772": {
             "name": "Budd Metroliner",
-            "liveries": [
-        {
-          "name": "tren",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/train-back-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture"
             ],
@@ -996,22 +824,7 @@
         },
         "cessna_172": {
             "name": "Cessna 172 Skyhawk",
-            "liveries": [
-        {
-          "name": "wtf",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/c172-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "why",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/c172-UAEAF-2.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture"
             ],
@@ -1055,17 +868,7 @@
         },
         "2cv": {
             "name": "Citroen 2CV",
-            "liveries": [
-        {
-          "name": "Panzerkampfwagen IV",
-          "texture": [
-            "",
-            "",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/2CV-UAEAF-LOL.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Normal map",
                 "Specular shader",
@@ -1101,15 +904,7 @@
         },
         "CubCrafters CC19 XCub_450602_5499": {
             "name": "CubCrafters CC19 XCub",
-            "liveries": [
-        {
-          "name": "a1r's personal",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Personal/xcub-a1r-personal.png"
-          ],
-          "credits": "A1rbus"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture"
             ],
@@ -1161,80 +956,7 @@
         },
         "alphajet_paf": {
             "name": "Dassault - Dornier Alpha Jet",
-            "liveries": [
-        {
-            "name": "Light Attack Airctaft",
-            "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/Alpha-F-UAEAF.png",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/Alpha-W-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "Nasr 1 Borec",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-1.png",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "Nasr 2 Borb",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-2.png",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "Nasr 3 Beluga",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-3.png",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "Nasr 4 Onyx",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-4.png",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "Nasr 5 Arnie",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-5.png",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "Nasr 6 A1rbus",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-6.png",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "Nasr 7 Infinity",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-7.png",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "Nasr 0 Unlabeled",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-fuselage-0.png",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/al-nasr-alphajet-wings.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Fuselage texture",
                 "Wing texture"
@@ -1246,22 +968,7 @@
         },
         "Dassault Mirage 2000-5_286491_3617": {
             "name": "Dassault Mirage 2000-5",
-            "liveries": [
-        {
-          "name": "mirage 1",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/MIRAGE-2000-UAEAF-1.png"
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "mirage 2",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/MIRAGE-2000-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture"
             ],
@@ -1281,78 +988,7 @@
         },
         "rafale": {
             "name": "Dassault Rafale M",
-            "liveries": [
-        {
-          "name": "UAE Rafale",
-          "texture": [
-            "",
-            "https://i.ibb.co/cS6kW02T/rafaleuae.jpg",
-            "",
-            ""
-          ],
-          "credits": "Raptor4001"
-        },
-        {
-          "name": "Rafale Realistic Camo",
-          "texture": [
-            "",
-            "https://i.ibb.co/rnVNZ4t/Rafale-UAEAF-2.png",
-            "",
-            ""
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "Default Livery",
-          "texture": [
-            "",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/Rafale-UAEAF-default.png",
-            "",
-            ""
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "Rafale 3",
-          "texture": [
-            "",
-            "https://i.ibb.co/qLnJWM3F/Rafale-UAEAF-1.png",
-            "",
-            ""
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "Rafale 5",
-          "texture": [
-            "",
-            "https://i.ibb.co/HD2SGgHw/UAEAF-rafale-5.jpg",
-            "",
-            ""
-          ],
-          "credits": "valery3737"
-        },
-        {
-          "name": "Al-Nasr Rafale",
-          "texture": [
-            "",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/Nasr-Al-Emarat-rafale.png",
-            "",
-            ""
-          ],
-          "credits": "BorecPepik"
-        },
-        {
-          "name": "Onyx's personal",
-          "texture": [
-            "",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Personal/Rafale-onyx-personal.png",
-            "",
-            ""
-          ],
-          "credits": "Onyx"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Normal map",
                 "Main texture",
@@ -1478,17 +1114,7 @@
         },
         "ec135": {
             "name": "Eurocopter EC135",
-            "liveries": [
-        {
-          "name": "Government",
-          "texture": [
-            "",
-            "",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/EC-135-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Normal map",
                 "Specular shader",
@@ -1512,36 +1138,7 @@
         },
         "A10 II Warthog_310810_2310": {
             "name": "Fairchild A10-C Thunderbolt II Warthog",
-            "liveries": [
-          {
-              "name": "A10 Desert Hog",
-              "texture": [
-                  "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/A-10C-UAEAF.png"
-              ],
-              "credits": "BorecPepik"
-          },
-          {
-              "name": "A10 Default",
-              "texture": [
-                  "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/A-10C-UAEAF-camo.png"
-              ],
-              "credits": "BorecPepik"
-          },
-          {
-              "name": "A10 gray with mouth",
-              "texture": [
-                  "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/A-10C-UAEAF-gray-mouth.png"
-              ],
-              "credits": "BorecPepik"
-          },
-          {
-              "name": "A10 gray",
-              "texture": [
-                  "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/A-10C-UAEAF-gray.png"
-              ],
-              "credits": "BorecPepik"
-          }
-      ],
+            "liveries": [],
             "labels": [
                 "Texture"
             ],
@@ -1561,16 +1158,7 @@
         },
         "genesis_267286_5909": {
             "name": "GE P42DC Genesis",
-            "liveries": [
-        {
-          "name": "Fear the AWACS train",
-          "texture": [
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/train-back-UAEAF.png",
-            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/train-front-UAEAF.png"
-          ],
-          "credits": "BorecPepik"
-        }
-      ],
+            "liveries": [],
             "labels": [
                 "Carriage Texture",
                 "Locomotive Texture"
