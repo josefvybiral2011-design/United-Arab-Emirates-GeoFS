@@ -1,6 +1,6 @@
 {
-    "name": "🇦🇪 United Arab Emirates 🇦🇪",
-    "color": "red",
+    "name": "🇦🇪 United Arab Emirates (Squadron leaders) 🇦🇪",
+    "color": "000000",
     "bgcolor": "#f0d795",
     "aircrafts": {
         "concorde": {
@@ -1780,7 +1780,67 @@
         },
         "dc10": {
             "name": "McDonell Douglas DC-10-40",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "UAE F-15",
+          "texture": [
+        {
+          "name": "General BIIIIIIRB",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/F-15-UAEAF-BIRB.png"
+          ],
+          "credits": "Tarunbeast & 737"
+        },
+        {
+          "name": "General Infinity",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/F-15-UAEAF-INFINITY.png"
+          ],
+          "credits": "Tarunbeast & 737"
+        },
+        {
+          "name": "General Jonah",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/F-15-UAEAF-JONAH.png"
+          ],
+          "credits": "Tarunbeast & 737"
+        },
+        {
+          "name": "CW1",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/F-15-UAEAF-CW1.png"
+          ],
+          "credits": "Tarunbeast & 737"
+        },
+        {
+          "name": "56th Fursan",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/F-15-UAEAF-FR56.png"
+          ],
+          "credits": "Tarunbeast & 737"
+        },
+        {
+          "name": "CW2",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/F-15-UAEAF-CW2.png"
+          ],
+          "credits": "Tarunbeast & 737"
+        },
+        {
+          "name": "157th Shaheen",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/F-15-UAEAF-SH157.png"
+          ],
+          "credits": "Tarunbeast & 737"
+        },
+        {
+          "name": "174th Rashed",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/F-15-UAEAF-RH174.png"
+          ],
+          "credits": "Tarunbeast & 737"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -1972,7 +2032,67 @@
         },
         "su35": {
             "name": "Sukhoi Su-35 Flanker",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "UAE Flanker",
+          "texture": [
+        {
+          "name": "General Tarun",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/Su-35-UAEAF-Tarun.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "General Infinity",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/Su-35-UAEAF-Infinity.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "General Chicken",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/Su-35-UAEAF-CHICKEN.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "CW1",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/Su-35-UAEAF-CW1.png"
+          ],
+          "credits": "BorecPepik"
+        },
+          {
+          "name": "56th Fursan",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/Su-35-UAEAF-Fursan.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "CW2",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/Su-35-UAEAF-CW2.png"
+          ],
+          "credits": "BorecPepik"
+        },
+         {
+          "name": "157th Shaheen",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/Su-35-UAEAF-Shaheen.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "174th Rashed",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/Sqn-leaders/Liveries/Sqn%20Leaders/Su-35-UAEAF-Rashed.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
