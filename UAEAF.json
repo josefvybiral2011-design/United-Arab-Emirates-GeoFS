@@ -1592,7 +1592,69 @@
         },
         "f16": {
             "name": "General Dynamics F16 Fighting Falcon",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "Desert Falcon",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-16-UAEAF-desert-camo.png"
+          ]
+        },
+        {
+          "name": "Have Glass",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-16-UAEAF-have-glass.png"
+          ]
+        },
+        {
+          "name": "Nasr 1",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/Nasr-Al-Emarat-1.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 2",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/Nasr-Al-Emarat-2.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 3",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/Nasr-Al-Emarat-3.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 4",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/Nasr-Al-Emarat-4.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 5",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/Nasr-Al-Emarat-5.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 6",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/Nasr-Al-Emarat-6.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 7",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Nasr%20Al%20Emarat/Nasr-Al-Emarat-7.jpg"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
@@ -1612,7 +1674,18 @@
         },
         "Grumman E-2 Hawkeye_286491_3460": {
             "name": "Grumman E-2 Hawkeye",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "UAE Navy",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/E-2-UAEAF-DOME.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/E-2-UAEAF-FUSELAGE.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/E-2-UAEAF-TAIL.png",
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Others/E-2-UAEAF-PROPELLER.png"
+          ],
+          "credits": "BorecPepik"
+        }
+            ],
             "labels": [
                 "Dome texture",
                 "Fuselage texture",
@@ -1628,7 +1701,29 @@
         },
         "MA-2_310810_2581": {
             "name": "Grumman F-14 Tomcat",
-            "liveries": [],
+            "liveries": [
+                        {
+          "name": "Desert tomcat",
+          "texture": [
+             "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-14-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        },
+       {
+          "name": "F-14 2",
+          "texture": [
+             "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-14-UAEAF-2.png"
+          ],
+          "credits": "Arnie"
+        },
+                        {
+          "name": "F-14 Black",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Jets/F-14-UAEAF-black.png"
+          ],
+          "credits": "BorecPepik"
+        }
+            ],
             "labels": [
                 "Texture"
             ],
