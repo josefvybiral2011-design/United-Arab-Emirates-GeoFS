@@ -1,11 +1,26 @@
 {
     "name": "🇦🇪 United Arab Emirates (main) 🇦🇪",
-    "color": "#000000",
+    "color": "000000",
     "bgcolor": "#f0d795",
     "aircrafts": {
         "concorde": {
             "name": "Aerospatiale France - British Aircraft Corporation Concorde",
-            "liveries": [],
+            "liveries": [
+           {
+          "name": "Bone",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/Concorde-UAEAF-2.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Concorde",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/Concorde-UAEAF.png"
+          ],
+          "credits": "BorecPepik (edited from nadech)"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
