@@ -1778,7 +1778,8 @@
                 ""
             ]
         },
-"name": "McDonell Douglas DC-10-40",
+        "dc10",
+        "name": "McDonell Douglas DC-10-40",
             "liveries": [],
             "labels": [
                 "Texture"
@@ -1790,7 +1791,6 @@
         "F-15C_450602_3591": {
             "name": "McDonnell Douglas F-15C Eagle",
             "liveries": [
-
         {
           "name": "General BIIIIIIRB",
           "texture": [
