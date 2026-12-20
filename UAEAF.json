@@ -1778,12 +1778,19 @@
                 ""
             ]
         },
-        "dc10": {
-            "name": "McDonell Douglas DC-10-40",
+"name": "McDonell Douglas DC-10-40",
+            "liveries": [],
+            "labels": [
+                "Texture"
+            ],
+            "defshader": [
+                ""
+            ]
+        },
+        "F-15C_450602_3591": {
+            "name": "McDonnell Douglas F-15C Eagle",
             "liveries": [
-        {
-          "name": "UAE F-15",
-          "texture": [
+
         {
           "name": "General BIIIIIIRB",
           "texture": [
