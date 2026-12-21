@@ -2083,7 +2083,7 @@
                 ""
             ]
         },
-        "17": {
+        "dc10": {
             "name": "McDonell Douglas DC-10-40",
             "liveries": [
         {
@@ -2091,7 +2091,7 @@
         "texture": [
           "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/DC-10-UAEAF.png"
         ],
-         "alias": "2",
+         "alias": "1",
         "credits": "BorecPepik"
         },
         {
