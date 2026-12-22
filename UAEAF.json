@@ -126,6 +126,24 @@
                 ""
             ]
         },
+        "33": {
+            "name": "Airbus a320neo (official)",
+            "liveries": [
+        {
+          "name": "UAE gov",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/a32neo-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
+            "labels": [
+                "Texture"
+            ],
+            "defshader": [
+                ""
+            ]
+        },
         "Airbus a321-211 _427352_5086": {
             "name": "Airbus a321-211",
             "liveries": [],
